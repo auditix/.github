@@ -1,4 +1,4 @@
-# Auditix
+![Auditix](https://raw.githubusercontent.com/auditix/.github/main/profile/assets/auditix-banner.png)
 
 **Self-hosted configuration audits for systems and networks.**
 
